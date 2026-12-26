@@ -4,7 +4,6 @@
     <td rowspan="4" align="center" valign="top" width="300">
       <img src="https://file.garden/aGePDE9X_j-yMokP/yyamie4.gif" width="240" alt="img 3" />
       <p align="center"><img src="https://file.garden/aGePDE9X_j-yMokP/yyamie2.png" width="280" alt="img 2" /></p>
-        <img src="https://file.garden/aGePDE9X_j-yMokP/yam1.png" width="250"/>
     </td>
     <td width="250">
       <details>
