@@ -4,6 +4,11 @@
     <td rowspan="4" align="center" valign="top" width="300">
       <img src="https://file.garden/aGePDE9X_j-yMokP/yyamie4.gif" width="240" alt="img 3" />
       <p align="center"><img src="https://file.garden/aGePDE9X_j-yMokP/yyamie2.png" width="280" alt="img 2" /></p>
+      <p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rj3bbtw5nlxqoubgxjahgkzvhi&cover_image=true&theme=spotify-embed&show_offline=false&background_color=4a565e&interchange=false&profanity=false&hide_remaster=false&bar_color=a2b5c4&bar_color_cover=true&mode=light">
+  </a>
+</p>
     </td>
     <td width="250">
       <details>
@@ -22,14 +27,18 @@ i am a <em><ins>minor</ins></em>, which <b><ins>iwec</ins></b> is highly encoura
   <br><br>
   <b>interests:</b><br>
   <b>kemono friends</b>, <sub>touhou, homestuck, r:1999, silver palace, higurashi, k-on!, show by rock!, zzz, kill la kill, tamen de gushi, i love your cruddy, and more!! </sub>
+  <br><br>
+  <b>typology:<b>
+  EXFP so/sx 7w6, 794 (im not too sure about it PLS FORGIVE ME)
 </details>
     </td>
   </tr>
   <tr>
     <td width="250">
       <details>
-        <summary><img src="https://file.garden/aGePDE9X_j-yMokP/b89.gif" width="20" alt="Dropdown Title" />&nbsp;&nbsp;misc!</summary>
-        later
+        <summary><img src="https://file.garden/aGePDE9X_j-yMokP/b89.gif" width="20" alt="Dropdown Title" />&nbsp;&nbsp;pt-related, byi</summary>
+        c+h or sitting with me is okay, <sub>but i will not make any promises on staying <b>forever</b>.</sub> whisper to interact alwaysss, <sub>i might miss messages...</sub><br>
+        (╥﹏╥)
       </details>
     </td>
   </tr>
