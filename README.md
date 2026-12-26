@@ -3,7 +3,7 @@
   <tr>
     <td rowspan="4" align="center" valign="top" width="300">
       <img src="https://file.garden/aGePDE9X_j-yMokP/yyamie4.gif" width="240" alt="img 3" />
-      <p align="center"><img src="https://file.garden/aGePDE9X_j-yMokP/yyamie5.png" width="280" alt="img 2" /></p>
+      <p align="center"><img src="https://file.garden/aGePDE9X_j-yMokP/yyami5.png" width="280" alt="img 2" /></p>
       <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rj3bbtw5nlxqoubgxjahgkzvhi&cover_image=true&theme=spotify-embed&show_offline=false&background_color=4a565e&interchange=false&profanity=false&hide_remaster=false&bar_color=a2b5c4&bar_color_cover=true&mode=light">
