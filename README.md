@@ -8,7 +8,7 @@
     </td>
     <td width="250">
       <details>
-        <summary><img src="https://file.garden/aGePDE9X_j-yMokP/pdteuy.gif" width="150" alt="Dropdown Title" /></summary>
+        <summary><img src="https://file.garden/aGePDE9X_j-yMokP/pdteuy.gif" width="50" alt="Dropdown Title" /></summary>
         First dropdown content here.
       </details>
     </td>
@@ -16,7 +16,7 @@
   <tr>
     <td width="250">
       <details>
-        <summary><img src="https://file.garden/aGePDE9X_j-yMokP/pdteuy.gif" width="150" alt="Dropdown Title" /></summary>
+        <summary><img src="https://file.garden/aGePDE9X_j-yMokP/pdteuy.gif" width="50" alt="Dropdown Title" /></summary>
         Second dropdown content here.
       </details>
     </td>
@@ -24,7 +24,7 @@
   <tr>
     <td width="250">
       <details>
-        <summary><img src="https://file.garden/aGePDE9X_j-yMokP/pdteuy.gif" width="150" alt="Dropdown Title" /></summary>
+        <summary><img src="https://file.garden/aGePDE9X_j-yMokP/pdteuy.gif" width="50" alt="Dropdown Title" /></summary>
         Third dropdown content here.
       </details>
     </td>
