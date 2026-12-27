@@ -23,10 +23,10 @@ i am a <em><ins>minor</ins></em>, which <b><ins>iwec</ins></b> is highly encoura
       <details>
   <summary><img src="https://file.garden/aGePDE9X_j-yMokP/rzjagi.gif" alt="ext!" />&nbsp;&nbsp;ext!</summary>
   <b>more:</b><br>
-  <sub> i am a</sub><b> slow replier + avoidant</b>, <sub>i'm not good at figuring my feelings out...</sub> please be patient with me!! <sub>i can't tell if you are serious or joking with your tones... </sub>
+  <sub> i am a</sub><b> slow replier + avoidant attachment</b>, <sub>i'm not good at figuring my feelings out...</sub> please be patient with me!! <sub>i can't tell if you are serious or joking with your tones... </sub>
   <br><br>
   <b>interests:</b><br>
-  <b>kemono friends</b>, <sub>touhou, homestuck, r:1999, silver palace, higurashi, k-on!, show by rock!, zzz, kill la kill, tamen de gushi, i love your cruddy, and more!! </sub>
+  <b>kemono friends</b>, <sub>touhou, rwby, homestuck, r:1999, silver palace, higurashi, k-on!, show by rock!, zzz, kill la kill, tamen de gushi, i love your cruddy, and more!! </sub>
   <br><br>
   <b>typology:<b>
   EXFP so/sx 7w6, 794 (im not too sure about it PLS FORGIVE ME)
