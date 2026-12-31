@@ -37,7 +37,7 @@ i am a <em><ins>minor</ins></em>, which <b><ins>iwec</ins></b> is highly encoura
     <td width="250">
       <details>
         <summary><img src="https://file.garden/aGePDE9X_j-yMokP/b89.gif" width="20" alt="Dropdown Title" />&nbsp;&nbsp;pt-related, byi</summary>
-        c+h or sitting with me is okay, <sub>but i will not make any promises on staying <b>forever</b>.</sub> whisper to interact alwaysss, <sub>i might miss messages...</sub><br>
+        c+h or sitting with me is okay, <sub>but i will not make any promises on staying <b>forever</b>.</sub> whisper to interact alwaysss, <sub>i might miss messages... i don't like to be the one to engage conversations sometimes..., but i'm <b>eager to make new friends</b></sub><br>
         (╥﹏╥)
       </details>
     </td>
