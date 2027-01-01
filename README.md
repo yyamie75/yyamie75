@@ -26,7 +26,8 @@ i am a <em><ins>minor</ins></em>, which <b><ins>iwec</ins></b> is highly encoura
   <b>more:</b><br>
   <sub> i am a</sub><b> slow replier + avoidant attachment</b>, <sub>i'm not good at figuring my feelings out...</sub> please be patient with me!! <sub>i can't tell if you are serious or joking with your tones... </sub>
   <br><br>
-  <sub>i am also</sub> SUPER SHY!!! <sub>when meeting new people, so i'm rather comfortable being with my friends when socializing with new people</sub> (´・ω・)`
+  <sub>i am also</sub> <b>SUPER SHY!!!</b> <sub>when meeting new people, so i'm rather comfortable being with my friends when socializing with new people</sub><br>
+  (´・ω・)`
   <br><br>
   <b>interests:</b><br>
   <b>kemono friends</b>, <sub>touhou, rwby, homestuck, r:1999, silver palace, higurashi, k-on!, show by rock!, zzz, kill la kill, tamen de gushi, i love your cruddy, and more!! </sub>
