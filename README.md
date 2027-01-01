@@ -13,8 +13,9 @@
     <td width="250">
       <details>
         <summary><img src="https://file.garden/aGePDE9X_j-yMokP/b90.gif" width="20" alt="Dropdown Title" />&nbsp;&nbsp;info! </summary>
-        kate or otter! ⸜( ´ ꒳ ` )⸝ <sub>i really like otters, especially the lutra cinerea or known as the <em>asian small clawed otter!</em></sub> <br>
-i am a <em><ins>minor</ins></em>, which <b><ins>iwec</ins></b> is highly encouraged <sub>when interacting with me, <em>(people who are under 13, and over than 19).</em></sub>
+        kate or otter! ⸜( ´ ꒳ ` )⸝ <sub>i really like otters, especially the lutra cinerea or known as the <em>asian small clawed otter!</em></sub> <br><br>
+i am a <em><ins>minor</ins></em>, which <b><ins>iwec</ins></b> is highly encouraged <sub>when interacting with me, <em>(people who are under 13, and over than 19).</em></sub><br><br>
+        <sub>i am </sub>filipino<sub>, but i prefer to speak in</sub> <b>english</b> <sub>more!!</sub> (gmt+8)
       </details>
     </td>
   </tr>
@@ -24,6 +25,8 @@ i am a <em><ins>minor</ins></em>, which <b><ins>iwec</ins></b> is highly encoura
   <summary><img src="https://file.garden/aGePDE9X_j-yMokP/rzjagi.gif" alt="ext!" />&nbsp;&nbsp;ext!</summary>
   <b>more:</b><br>
   <sub> i am a</sub><b> slow replier + avoidant attachment</b>, <sub>i'm not good at figuring my feelings out...</sub> please be patient with me!! <sub>i can't tell if you are serious or joking with your tones... </sub>
+  <br><br>
+  <sub>i am also</sub> SUPER SHY!!! <sub>when meeting new people, so i'm rather comfortable being with my friends when socializing with new people</sub> (´・ω・)`
   <br><br>
   <b>interests:</b><br>
   <b>kemono friends</b>, <sub>touhou, rwby, homestuck, r:1999, silver palace, higurashi, k-on!, show by rock!, zzz, kill la kill, tamen de gushi, i love your cruddy, and more!! </sub>
@@ -37,8 +40,8 @@ i am a <em><ins>minor</ins></em>, which <b><ins>iwec</ins></b> is highly encoura
     <td width="250">
       <details>
         <summary><img src="https://file.garden/aGePDE9X_j-yMokP/b89.gif" width="20" alt="Dropdown Title" />&nbsp;&nbsp;pt-related, byi</summary>
-        c+h or sitting with me is okay, <sub>but i will not make any promises on staying <b>forever</b>.</sub> whisper to interact alwaysss, <sub>i might miss messages... i don't like to be the one to engage conversations sometimes..., but i'm <b>eager to make new friends</b></sub><br>
-        (╥﹏╥)
+        c+h or sitting with me is okay, <sub>but i will not make any promises on staying <b>forever</b>.</sub> whisper to interact alwaysss, <sub>i might miss messages...</sub><br>
+      (╥﹏╥)
       </details>
     </td>
   </tr>
