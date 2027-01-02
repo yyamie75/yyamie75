@@ -41,7 +41,6 @@ i am a <em><ins>minor</ins></em>, which <b><ins>iwec</ins></b> is highly encoura
     <td width="250">
       <details>
         <summary><img src="https://file.garden/aGePDE9X_j-yMokP/b89.gif" width="20" alt="Dropdown Title" />&nbsp;&nbsp;pt-related, byi</summary>
-        <br>
         <b>c+h or sitting with me is okay</b>, <sub>but i will not make any promises on staying <b>forever</b>.</sub>
         <br><br>
         <b>whisper to interact alwaysss</b>, <br><sub>i might miss messages...</sub>(╥﹏╥)
